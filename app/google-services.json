@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316726522413",
+    "project_id": "optimus2-e1164",
+    "storage_bucket": "optimus2-e1164.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316726522413:android:db519e446905379294fea4",
+        "android_client_info": {
+          "package_name": "com.example.optimus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkp3fC4MIo_7EpMnUQ7pfPJw2yX_Dei8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
